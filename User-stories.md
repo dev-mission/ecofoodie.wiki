@@ -8,4 +8,6 @@
 
 * User can submit a picture of a new single-use waste item for a restaurant
 
+* User can edit their profile
+
 * Admin can review and approve/edit/decline new submissions to the site
