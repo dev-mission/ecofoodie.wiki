@@ -1,4 +1,4 @@
-* User can see how to dispose of single-use waste items in a restaurant
+* [User can see how to dispose of single-use waste items in a restaurant](User-can-see-how-to-dispose-of-single-use-waste-items-in-a-restaurant)
 
 * User can search for restaurants near their current location
 
