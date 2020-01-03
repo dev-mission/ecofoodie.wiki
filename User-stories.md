@@ -2,7 +2,7 @@
 
 * [User can search for restaurants near their current location](User-can-search-for-restaurants-near-their-current-location)
 
-* [User can create a new account in the site, that creates a profile](User-can-create-a-new-account-in-the-site-that creates-a-profile)
+* [User can create a new account in the site that creates a profile](User-can-create-a-new-account-in-the-site-that creates-a-profile)
 
 
 * User can submit a new restaurant to the site
