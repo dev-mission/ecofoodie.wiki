@@ -6,7 +6,7 @@
 
 * [User can submit a new restaurant to the site](User-can-submit-a-new-restaurant-to-the-site)
 
-* [User can submit a picture of a new single-use waste item for a restaurant]
+* (User-can-submit-a-picture-of-a-new-single-use-waste-item-for-a-restaurant)
 
 * [User can edit their profile](User-can-edit-their-profile)
 
