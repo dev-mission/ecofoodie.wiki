@@ -1,1 +1,1 @@
-Image![](https://ibb.co/9N25R0B)
+<img![](https://ibb.co/9N25R0B)>
