@@ -1,6 +1,5 @@
 Homepage:
-<br> 
-<img src="https://i.ibb.co/f8s4KVT/Homepage.png" alt="Homepage" border="0" width ="320">
+<br><img src="https://i.ibb.co/f8s4KVT/Homepage.png" alt="Homepage" border="0" width ="320">
 Login Page:
 <img src="https://i.ibb.co/Mph6KbQ/Login-Page.png" alt="Login-Page" border="0" width="300">
 </br>
