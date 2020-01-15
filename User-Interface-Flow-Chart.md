@@ -10,3 +10,5 @@ Homepage:
 <br><img src="https://i.ibb.co/5KgKWD0/create-profile1.png" alt="create-profile1" border="0" width="320"></br>
 <br>Upload Image:
 <br><img src="https://i.ibb.co/yp1zKv9/Upload-Image.png" alt="Upload-Image" border="0" width="320"></br>
+<br>Taking Picture:
+<br><img src="https://i.ibb.co/bskhF4H/Taking-Picture.png" alt="Taking-Picture" border="0" width="320"></br>
