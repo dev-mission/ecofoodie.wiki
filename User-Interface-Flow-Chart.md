@@ -4,7 +4,7 @@ Homepage:
 <br><img src="https://i.ibb.co/4fnWgKt/Create-an-account.png" alt="Create-an-account" border="0" width="320"></br>
 <br>Signup Page:
 <br><img src="https://i.ibb.co/KLmsk2G/Signup-Page.png" alt="Signup-Page" border="0" width="320"></br>
-<br>SignIn Page:
+<br>LogIn Page:
 <br><img src="https://i.ibb.co/Mph6KbQ/Login-Page.png" alt="Login-Page" border="0" width="320"></br>
 <br>Create a Profile:
 <br><img src="https://i.ibb.co/5KgKWD0/create-profile1.png" alt="create-profile1" border="0" width="320"></br>
