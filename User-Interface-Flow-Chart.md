@@ -14,3 +14,5 @@ Homepage:
 <br><img src="https://i.ibb.co/bskhF4H/Taking-Picture.png" alt="Taking-Picture" border="0" width="320"></br>
 <br>Select a restaurant to upload this image to:
 <br><img src="https://i.ibb.co/PMy83Db/Select-Restaurant.png" alt="Select-Restaurant" border="0" width="320"></br>
+<br>Choose Image Category:
+<br><img src="https://i.ibb.co/TTMKm5S/Choose-Image-Category.png" alt="Choose-Image-Category" border="0" width="320"></br>
