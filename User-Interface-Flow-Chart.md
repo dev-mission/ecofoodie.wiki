@@ -16,3 +16,5 @@ Homepage:
 <br><img src="https://i.ibb.co/PMy83Db/Select-Restaurant.png" alt="Select-Restaurant" border="0" width="320"></br>
 <br>Choose Image Category:
 <br><img src="https://i.ibb.co/TTMKm5S/Choose-Image-Category.png" alt="Choose-Image-Category" border="0" width="320"></br>
+<br>Option to add another photo:
+<br><img src="https://i.ibb.co/N6M76DG/Option-to-Add-photo.png" alt="Option-to-Add-photo" border="0" width="320"></br>
