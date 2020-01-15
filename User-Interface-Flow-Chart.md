@@ -12,3 +12,5 @@ Homepage:
 <br><img src="https://i.ibb.co/yp1zKv9/Upload-Image.png" alt="Upload-Image" border="0" width="320"></br>
 <br>Snapping a photo of the product:
 <br><img src="https://i.ibb.co/bskhF4H/Taking-Picture.png" alt="Taking-Picture" border="0" width="320"></br>
+<br>Select a restaurant to upload the picture to:
+<br><img src="https://i.ibb.co/PMy83Db/Select-Restaurant.png" alt="Select-Restaurant" border="0" width="320"></br>
