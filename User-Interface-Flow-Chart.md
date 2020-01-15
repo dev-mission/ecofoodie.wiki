@@ -22,3 +22,5 @@ Homepage:
 <br><img src="https://i.ibb.co/27TfVY5/Finished-Uploading-Photo.png" alt="Finished-Uploading-Photo" border="0" width="320"></br>
 <br>Eco-Rating:
 </br><img src="https://i.ibb.co/g9j82hS/Eco-Rating.png" alt="Eco-Rating" border="0" width="320"></br>
+<br>Search Restaurant:
+<br><img src="https://i.ibb.co/5kH4847/Search-Restaurant.png" alt="Search-Restaurant" border="0"></br>
