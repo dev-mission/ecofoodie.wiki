@@ -25,4 +25,4 @@ Homepage:
 <br>Search Restaurant:
 <br><img src="https://i.ibb.co/5kH4847/Search-Restaurant.png" alt="Search-Restaurant" border="0" width="320"></br>
 <br>Guidance to dispose trash properly:
-<br><img src="https://i.ibb.co/5shMX1G/Guidance.png" alt="Guidance" border="0"></br>
+<br><img src="https://i.ibb.co/5shMX1G/Guidance.png" alt="Guidance" border="0" width="320"></br>
