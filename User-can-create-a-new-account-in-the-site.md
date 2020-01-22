@@ -6,3 +6,5 @@ Homepage:
 <br><img src="https://i.ibb.co/KLmsk2G/Signup-Page.png" alt="Signup-Page" border="0" width="320"></br>
 <br>LogIn Page:
 <br><img src="https://i.ibb.co/Mph6KbQ/Login-Page.png" alt="Login-Page" border="0" width="320"></br>
+<br>Forget Password:
+<br><img src="https://i.ibb.co/k0JFXVh/forget-password.jpg" alt="forget-password" border="0" width="320"></br>
