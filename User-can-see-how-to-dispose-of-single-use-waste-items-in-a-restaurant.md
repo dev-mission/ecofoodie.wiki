@@ -1,0 +1,2 @@
+Select a specific category on how to dispose the waste item:
+<br><img src="https://i.ibb.co/MhwdQTb/Properly-Dispose.jpg" alt="Properly-Dispose" border="0" width="320"></br>
