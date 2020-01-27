@@ -14,4 +14,4 @@
 
 * [Admin can review and approve/edit/decline new submissions to the site](Admin-can-review-and-approve/edit/decline)
 
-*[User can add restaurants when it show no results](User-can-add-restaurants-when-it-show-no-results)
+* [User can add restaurants when it show no results](User-can-add-restaurants-when-it-show-no-results)
