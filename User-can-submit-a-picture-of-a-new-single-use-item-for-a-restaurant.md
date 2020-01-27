@@ -4,3 +4,5 @@ User can submit a picture of a new single-use item for a restaurant:
 <br><img src="https://i.ibb.co/H4tJxKn/Select-Restaurant.jpg" alt="Select-Restaurant" border="0" width="320"></br>
 <br>Description of the uploaded Image:
 <br><img src="https://i.ibb.co/Xj6P1hx/Describe-Image.jpg" alt="Describe-Image" border="0" width="320"></br>
+<br>An option to add another photo to upload:
+<br><img src="https://i.ibb.co/7znN9py/AddPhoto.jpg" alt="AddPhoto" border="0" width="320"></br>
