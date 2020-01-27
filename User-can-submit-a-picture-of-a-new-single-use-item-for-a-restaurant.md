@@ -2,3 +2,5 @@ User can submit a picture of a new single-use item for a restaurant:
 <br><img src="https://i.ibb.co/hCMQTMC/Upload.jpg" alt="Upload" border="0" width="320"></br>
 <br>Select a specific restaurant to upload this image to:
 <br><img src="https://i.ibb.co/H4tJxKn/Select-Restaurant.jpg" alt="Select-Restaurant" border="0" width="320"></br>
+<br>Description of the uploaded Image:
+<br><img src="https://i.ibb.co/Xj6P1hx/Describe-Image.jpg" alt="Describe-Image" border="0" width="320"></br>
